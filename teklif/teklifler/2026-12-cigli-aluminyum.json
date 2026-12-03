@@ -1,0 +1,104 @@
+{
+  "no": "BYC-2026-1203",
+  "tarih": "03.12.2026",
+  "baslik": "Dijital Pazarlama Teklifi",
+  "alt_baslik": "Sosyal medya, Google Ads, SEO ve blog içerik yönetimi",
+  "musteri": {
+    "ad": "Çığlı Alüminyum",
+    "hitap": "Sayın Çığlı Alüminyum Yetkilisi,"
+  },
+  "giris": [
+    "Görüşmemizde paylaştığınız bilgiler ve ihtiyaçlarınız doğrultusunda, Çığlı Alüminyum'un dijital kanallardaki görünürlüğünü artırmak ve web sitenize nitelikli müşteri talebi kazandırmak üzere hazırladığımız teklifi bilgilerinize sunarız.",
+    "Dört hizmeti tek bir ekip ve tek bir aylık paket altında topluyoruz: reklam, SEO, blog ve sosyal medya birbirini besleyecek şekilde aynı plan üzerinden yönetilir."
+  ],
+  "hedefler": [
+    { "baslik": "Görünürlük", "metin": "Alüminyum ürün ve hizmetlerini arayan müşterilerin sizi Google'da ilk sayfada bulması." },
+    { "baslik": "Talep", "metin": "Web sitenize gelen teklif formu, telefon ve WhatsApp taleplerinin artırılması." },
+    { "baslik": "Güven", "metin": "Sosyal medyada düzenli ve kurumsal bir marka görünümü oluşturulması." }
+  ],
+  "aylik_ozet": [
+    { "deger": "4", "etiket": "Instagram gönderisi", "not": "haftada 1" },
+    { "deger": "2", "etiket": "SEO uyumlu blog yazısı", "not": "ayda 2" },
+    { "deger": "7/24", "etiket": "Google Ads yayını", "not": "haftalık optimizasyon" },
+    { "deger": "1", "etiket": "Performans raporu", "not": "ve değerlendirme toplantısı" }
+  ],
+  "hizmetler": [
+    {
+      "kod": "sosyal-medya",
+      "rozet": "Haftada 1 gönderi",
+      "kalemler": [
+        "Instagram'da haftada 1 gönderi (ayda 4): tasarım, metin ve etiket çalışması",
+        "Paylaşımların Facebook sayfanızda eş zamanlı yayınlanması",
+        "Aylık içerik takviminin hazırlanıp onayınıza sunulması",
+        "Yorum ve mesajların mesai saatlerinde takibi, satış taleplerinin tarafınıza iletilmesi"
+      ]
+    },
+    { "kod": "google-ads", "rozet": "Sürekli yayın" },
+    { "kod": "seo", "rozet": "Sürekli çalışma" },
+    {
+      "kod": "blog",
+      "rozet": "Ayda 2 yazı",
+      "kalemler": [
+        "Ayda 2 adet özgün, SEO uyumlu blog yazısı",
+        "Alüminyum sektöründe aranan konulara göre anahtar kelime odaklı planlama",
+        "Görsel seçimi ve web sitenizde yayınlanması",
+        "Yazıların sosyal medya paylaşımlarıyla desteklenmesi"
+      ]
+    }
+  ],
+  "plan": [
+    {
+      "donem": "1. Ay",
+      "baslik": "Analiz ve Kurulum",
+      "maddeler": [
+        "Web sitesi, rakip ve anahtar kelime analizi",
+        "Analytics, Search Console ve dönüşüm takibinin kurulması",
+        "Google Ads hesabının ve ilk kampanyaların yayına alınması",
+        "Sosyal medya profillerinin düzenlenmesi, ilk içerik takvimi"
+      ]
+    },
+    {
+      "donem": "2. Ay",
+      "baslik": "Yayın ve Optimizasyon",
+      "maddeler": [
+        "Teknik SEO düzeltmeleri ve sayfa içi optimizasyon",
+        "Reklam verilerine göre teklif ve kelime optimizasyonu",
+        "Düzenli blog ve sosyal medya yayın akışı"
+      ]
+    },
+    {
+      "donem": "3. Ay ve sonrası",
+      "baslik": "Büyütme",
+      "maddeler": [
+        "En iyi sonuç veren kelime ve kampanyalara ağırlık verilmesi",
+        "Yeni içerik başlıklarıyla organik trafiğin genişletilmesi",
+        "Aylık rapor ve toplantılarla hedeflerin güncellenmesi"
+      ]
+    }
+  ],
+  "raporlama": [
+    "Her ay başında; web sitesi trafiği, organik sıralamalar, reklam harcaması ve dönüşümler ile sosyal medya etkileşimlerini içeren performans raporu paylaşılır.",
+    "Ayda bir değerlendirme toplantısı ile sonuçlar birlikte gözden geçirilir ve bir sonraki ayın planı belirlenir."
+  ],
+  "beklentiler": [
+    "Ürün, üretim ve proje fotoğrafları ile kurumsal bilgilerin paylaşılması",
+    "Web sitesi yönetim paneli ve mevcut hesaplar için erişim yetkisi",
+    "İçerik takvimi ve onaylar için bir iletişim sorumlusu belirlenmesi"
+  ],
+  "fiyat": {
+    "tur": "aylik",
+    "paket_adi": "Aylık Dijital Pazarlama Paketi",
+    "kalemler": [
+      { "ad": "Sosyal Medya Yönetimi", "aciklama": "Instagram, haftada 1 gönderi" },
+      { "ad": "Google Ads Yönetimi", "aciklama": "Kurulum, takip ve haftalık optimizasyon" },
+      { "ad": "SEO Optimizasyonu", "aciklama": "Teknik, sayfa içi ve yerel SEO" },
+      { "ad": "Blog İçerik Üretimi", "aciklama": "Ayda 2 SEO uyumlu yazı" },
+      { "ad": "Raporlama ve Toplantı", "aciklama": "Aylık rapor ve değerlendirme" }
+    ],
+    "toplam": 20000
+  },
+  "sartlar": "aylik",
+  "ek_sartlar": [],
+  "one_cikan_referanslar": ["Seykoç Alüminyum", "Sima Alüminyum", "Durukanlar Metal", "Metalreyonu"],
+  "referans_notu": "Alüminyum ve metal sektörünü yakından tanıyoruz: sektörünüzdeki firmalarla yürüttüğümüz çalışmalar, Çığlı Alüminyum için ilk günden doğru kelimeleri ve doğru mesajı seçmemizi sağlar."
+}

@@ -1,0 +1,22 @@
+{
+  "aylik": {
+    "odeme": "Hizmet bedeli aylık olarak faturalandırılır ve her ayın ilk haftasında havale/EFT veya kredi kartı ile tahsil edilir.",
+    "maddeler": [
+      "Google Ads ve sosyal medya reklam bütçeleri hizmet bedeline dahil değildir; doğrudan ilgili platforma, firmanız tarafından ödenir.",
+      "Reklam hesapları, sosyal medya hesapları ve üretilen tüm içeriklerin mülkiyeti firmanıza aittir.",
+      "Gerekli bilgi, görsel ve onayların firmanız tarafından zamanında iletilmesi halinde çalışmalar planlanan takvimde yürütülür; bilgi aktarımından kaynaklanan gecikmelerden BYC Media sorumlu tutulamaz.",
+      "Video çekimi, 3D animasyon ve yabancı dil tercümesi gibi ek üretimler, talebin içeriğine göre ayrıca fiyatlandırılır.",
+      "SEO ve içerik çalışmaları birikimli ilerler; kalıcı sonuç için en az 6 aylık çalışma önerilir. Arama motoru sıralamaları için kesin sıra garantisi verilmez."
+    ]
+  },
+  "proje": {
+    "odeme": "Toplam bedelin %40'ı proje başlangıcında avans olarak, kalanı proje tesliminde havale/EFT veya kredi kartı ile tahsil edilir.",
+    "maddeler": [
+      "Gerekli bilgi ve içeriklerin firmanız tarafından iletilmesi halinde proje, kararlaştırılan iş günü süresi içinde teslim edilir; bilgi aktarımından kaynaklanan gecikmelerden BYC Media sorumlu tutulamaz.",
+      "Firmanıza ait sunucu altyapısından kaynaklanan tasarım ve yayın gecikmelerinden BYC Media sorumlu tutulamaz.",
+      "Alan adı ve hosting hizmetleri, BYC Media üzerinden alınması halinde 1 yıl süreyle geçerlidir.",
+      "Fiyatlara yabancı dil tercümesi dahil değildir.",
+      "Teslim edilen projede, genel yapıyı bozmamak kaydıyla 1 ay süreyle değişiklik ve güncellemeler ücretsiz yapılır; sonrasındaki talepler hizmetin türüne göre ücretlendirilir."
+    ]
+  }
+}

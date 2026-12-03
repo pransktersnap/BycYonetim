@@ -1,0 +1,11 @@
+{
+  "name": "byc-yonetim",
+  "private": true,
+  "description": "BYC Media teklif hazırlama sistemi",
+  "scripts": {
+    "teklif": "node teklif/olustur.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

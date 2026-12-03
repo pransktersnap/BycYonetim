@@ -1,0 +1,88 @@
+{
+  "sosyal-medya": {
+    "ad": "Sosyal Medya Yönetimi",
+    "ikon": "sosyal",
+    "ozet": "Markanızın sosyal medyada düzenli, tutarlı ve kurumsal görünmesini sağlıyoruz.",
+    "kalemler": [
+      "Aylık içerik takvimi hazırlanır ve onayınıza sunulur",
+      "Gönderi tasarımı, metin yazımı ve etiket çalışması",
+      "Profil, kapak ve öne çıkanlar düzeninin kurumsal kimliğe uyarlanması",
+      "Yorum ve mesajların mesai saatlerinde takibi, satış taleplerinin tarafınıza iletilmesi"
+    ]
+  },
+  "google-ads": {
+    "ad": "Google Ads Yönetimi",
+    "ikon": "reklam",
+    "ozet": "Ürün ve hizmetlerinizi arayan müşterilere, aradıkları anda ulaşıyoruz.",
+    "kalemler": [
+      "Hesap kurulumu veya mevcut hesabın denetimi",
+      "Anahtar kelime araştırması ve arama ağı kampanyalarının kurulması",
+      "Dönüşüm takibi: form, telefon ve WhatsApp tıklamaları",
+      "Haftalık optimizasyon: teklif, reklam metni ve negatif kelime yönetimi"
+    ]
+  },
+  "seo": {
+    "ad": "SEO Optimizasyonu",
+    "ikon": "seo",
+    "ozet": "Web sitenizin Google'da organik olarak üst sıralara çıkması için çalışıyoruz.",
+    "kalemler": [
+      "Teknik SEO denetimi ve hataların giderilmesi",
+      "Anahtar kelime haritası ve sayfa içi optimizasyon (başlık, açıklama, iç bağlantı)",
+      "Google Search Console ve Analytics kurulumu / kontrolü",
+      "Google İşletme Profili optimizasyonu ve aylık sıralama takibi"
+    ]
+  },
+  "blog": {
+    "ad": "Blog İçerik Üretimi",
+    "ikon": "blog",
+    "ozet": "Sektörünüzde aranan konularda, SEO uyumlu ve özgün içerikler yayınlıyoruz.",
+    "kalemler": [
+      "Anahtar kelime odaklı konu planlaması",
+      "Özgün, SEO uyumlu blog yazılarının hazırlanması",
+      "Görsel seçimi ve web sitenizde yayınlanması",
+      "Yazıların sosyal medya paylaşımlarıyla desteklenmesi"
+    ]
+  },
+  "web-bakim": {
+    "ad": "Web Sitesi Yönetim ve Bakım",
+    "ikon": "web",
+    "ozet": "Web sitenizin güncel, hızlı ve güvenli kalmasını sağlıyoruz.",
+    "kalemler": [
+      "İçerik ve görsel güncellemeleri",
+      "Yedekleme, güvenlik ve sürüm güncellemeleri",
+      "Hız ve erişilebilirlik kontrolleri",
+      "Ziyaretçi trafiğinin Google Analytics ile izlenmesi"
+    ]
+  },
+  "web-tasarim": {
+    "ad": "Web Sitesi Tasarım ve Yazılım",
+    "ikon": "web",
+    "ozet": "Kurumsal kimliğinize uygun, mobil uyumlu ve hızlı web siteleri tasarlıyoruz.",
+    "kalemler": [
+      "Keşif, analiz ve size özel arayüz tasarımı",
+      "Mobil uyumlu, SEO dostu ve hızlı açılan kod yapısı",
+      "İçerik girişi, test ve yayına alma",
+      "Yayın sonrası 1 ay ücretsiz düzenleme desteği"
+    ]
+  },
+  "e-ticaret": {
+    "ad": "E-Ticaret Sitesi Kurulumu",
+    "ikon": "eticaret",
+    "ozet": "Ürünlerinizi online satışa hazır, güvenli bir e-ticaret altyapısına taşıyoruz.",
+    "kalemler": [
+      "Tema uyarlama ve kurumsal kimliğe uygun arayüz düzenlemesi",
+      "Ödeme altyapısı (sanal pos / ödeme kuruluşu) entegrasyonu",
+      "İlk ürünlerin girişi ve SEO ayarları",
+      "Yönetim paneli kullanım eğitimi"
+    ]
+  },
+  "raporlama": {
+    "ad": "Raporlama ve Toplantı",
+    "ikon": "rapor",
+    "ozet": "Yapılan her çalışmayı ölçüyor, sonuçları sizinle şeffaf biçimde paylaşıyoruz.",
+    "kalemler": [
+      "Her ay başında performans raporu",
+      "Aylık değerlendirme ve planlama toplantısı"
+    ]
+  }
+}
