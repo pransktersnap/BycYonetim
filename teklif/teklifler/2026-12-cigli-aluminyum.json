@@ -51,7 +51,7 @@
       "donem": "1. Ay",
       "baslik": "Analiz ve Kurulum",
       "maddeler": [
-        "Web sitesi, rakip ve anahtar kelime analizi",
+        "Web sitesi ve rakip analizi; hedef anahtar kelime listesinin birlikte belirlenmesi",
         "Analytics, Search Console ve dönüşüm takibinin kurulması",
         "Google Ads hesabının ve ilk kampanyaların yayına alınması",
         "Sosyal medya profillerinin düzenlenmesi, ilk içerik takvimi"
@@ -77,7 +77,7 @@
     }
   ],
   "raporlama": [
-    "Her ay başında; web sitesi trafiği, organik sıralamalar, reklam harcaması ve dönüşümler ile sosyal medya etkileşimlerini içeren performans raporu paylaşılır.",
+    "Her ay başında; web sitesi trafiği, hedef anahtar kelimelerdeki sıralama değişimleri, reklam harcaması ve dönüşümler ile sosyal medya etkileşimlerini içeren performans raporu paylaşılır.",
     "Ayda bir değerlendirme toplantısı ile sonuçlar birlikte gözden geçirilir ve bir sonraki ayın planı belirlenir."
   ],
   "beklentiler": [
@@ -91,7 +91,7 @@
     "kalemler": [
       { "ad": "Sosyal Medya Yönetimi", "aciklama": "Instagram, haftada 1 gönderi" },
       { "ad": "Google Ads Yönetimi", "aciklama": "Kurulum, takip ve haftalık optimizasyon" },
-      { "ad": "SEO Optimizasyonu", "aciklama": "Teknik, sayfa içi ve yerel SEO" },
+      { "ad": "SEO Optimizasyonu", "aciklama": "Teknik ve sayfa içi SEO, anahtar kelime takibi" },
       { "ad": "Blog İçerik Üretimi", "aciklama": "Ayda 2 SEO uyumlu yazı" },
       { "ad": "Raporlama ve Toplantı", "aciklama": "Aylık rapor ve değerlendirme" }
     ],
