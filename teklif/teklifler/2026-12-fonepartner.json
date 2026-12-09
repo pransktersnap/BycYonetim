@@ -1,0 +1,78 @@
+{
+  "no": "BYC-2026-1209",
+  "tarih": "09.12.2026",
+  "baslik": "Web Sitesi Yenileme ve SEO Teklifi",
+  "alt_baslik": "Yapay zeka görünürlüğü düzeltmeleri, yeni web sitesi ve aylık SEO çalışması",
+  "musteri": {
+    "ad": "Fonepartner",
+    "hitap": "Sayın Fonepartner Yetkilisi,"
+  },
+  "giris": [
+    "Müşterileriniz artık hizmet sağlayıcı ararken ChatGPT gibi yapay zeka asistanlarına da soruyor. www.fonepartner.com için alınan AI görünürlük raporuna göre, İstanbul'da çağrı merkezi ve müşteri deneyimi hizmeti arayan 5 örnek sorunun hiçbirinde Fonepartner önerilmiyor.",
+    "Sebep hizmetiniz değil, sitenizin yapısı. Bu eksikleri bir kereye mahsus giderip sitenizi baştan yeniliyor, ardından belirlediğiniz anahtar kelimelerde aylık SEO çalışmasıyla görünürlüğünüzü büyütüyoruz."
+  ],
+  "ozet_basligi": "Bugünkü Durum",
+  "ozet_uyari": true,
+  "ozet_kaynak": "Kaynak: MessGEO AI görünürlük raporu, www.fonepartner.com, ölçüm tarihi 26.11.2026.",
+  "aylik_ozet": [
+    { "deger": "0/10", "etiket": "ChatGPT görünürlük puanı", "not": "5 aramada hiç önerilmedi" },
+    { "deger": "54/100", "etiket": "AI hazırlık skoru", "not": "seviye: zayıf" },
+    { "deger": "0/9", "etiket": "Yapılandırılmış veri", "not": "şema işaretlemesi yok" },
+    { "deger": "7/20", "etiket": "Alıntılanabilir içerik", "not": "özet, SSS ve veri eksik" }
+  ],
+  "hedefler": [
+    { "baslik": "Düzelt", "metin": "Raporda eksik ve geliştirilmeli görünen kontrollerin tek seferde giderilmesi." },
+    { "baslik": "Yenile", "metin": "Sitenin yapay zeka ve arama motorlarının rahatça okuyacağı yapıda baştan kurulması." },
+    { "baslik": "Büyüt", "metin": "Hedef anahtar kelimelerde aylık SEO çalışmasıyla kalıcı görünürlük." }
+  ],
+  "hizmetler": [
+    { "kod": "geo", "rozet": "Tek seferlik" },
+    {
+      "kod": "web-tasarim",
+      "ad": "Web Sitesi Yenileme",
+      "rozet": "Tek seferlik",
+      "ozet": "Sitenizi, rapordaki bulgulara uygun şekilde baştan tasarlıyor ve kuruyoruz.",
+      "kalemler": [
+        "Kurumsal kimliğinize uygun, mobil uyumlu yeni arayüz tasarımı",
+        "Hizmet sayfalarının net, alıntılanabilir içerik yapısıyla yeniden kurgulanması",
+        "Hızlı açılan, semantik ve SEO dostu altyapı; eski adreslerin yönlendirilmesi",
+        "Test, yayına alma ve yayın sonrası 1 ay ücretsiz düzenleme"
+      ]
+    },
+    {
+      "kod": "seo",
+      "ad": "Aylık SEO Çalışması",
+      "rozet": "Aylık",
+      "ozet": "Sizin belirlediğiniz anahtar kelimelerde Google sıralamalarınızı yükseltmek için çalışıyoruz.",
+      "kalemler": [
+        "Hedef anahtar kelime listesinin birlikte belirlenmesi",
+        "Bu kelimeler için sayfa içi optimizasyon ve içerik iyileştirmeleri",
+        "Teknik SEO takibi ve hataların giderilmesi",
+        "Hedef kelimelerde Google sıralamalarının takibi"
+      ]
+    },
+    {
+      "kod": "raporlama",
+      "rozet": "Aylık",
+      "kalemler": [
+        "Her ay anahtar kelime sıralamaları ve site trafiğini içeren performans raporu",
+        "AI görünürlük ölçümünün yenilenerek ilk raporla karşılaştırılması",
+        "Aylık değerlendirme ve planlama toplantısı"
+      ]
+    }
+  ],
+  "referans_sayfasi": false,
+  "fiyat": {
+    "tur": "karma",
+    "tek_seferlik": 40000,
+    "aylik": 15000,
+    "kalemler": [
+      { "ad": "Web Sitesi Yenileme", "aciklama": "Tasarım, içerik yapısı ve altyapı", "tutar": 40000 },
+      { "ad": "AI Görünürlük Düzeltmeleri", "aciklama": "Şema, özet/SSS, llms.txt, indeks kayıtları", "dahil_metni": "Yenilemeye dahil" },
+      { "ad": "Aylık SEO Çalışması", "aciklama": "Hedef anahtar kelimeler, optimizasyon, takip", "tutar": 15000, "birim": " / ay" },
+      { "ad": "Raporlama ve Toplantı", "aciklama": "Aylık rapor, AI ölçümü, değerlendirme", "dahil_metni": "Aylığa dahil" }
+    ]
+  },
+  "sartlar": "karma",
+  "ek_sartlar": []
+}

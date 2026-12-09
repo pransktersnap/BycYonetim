@@ -40,6 +40,7 @@ const IKONLAR = {
   sosyal:
     '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/>',
   reklam: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/><path d="M8 12.5l2-2 2 1.5 2.5-3"/>',
+  ai: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7z"/>',
   seo: '<path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/>',
   blog: '<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h7M9 16h7"/>',
   web: '<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M9 22h6M12 18v4"/>',
@@ -61,7 +62,12 @@ const sartSeti = sartSetleri[t.sartlar || 'aylik'];
 if (!sartSeti) throw new Error(`Şart seti bulunamadı: ${t.sartlar} (teklif/sabit/sartlar.json)`);
 const gecerlilik = t.gecerlilik || firma.teklif_gecerlilik;
 const aylik = t.fiyat.tur === 'aylik';
+const karma = t.fiyat.tur === 'karma'; // tek seferlik iş + aylık hizmet birlikte
 const birim = aylik ? ' / ay' : '';
+const kdvli = (n) => n + Math.round((n * firma.kdv_orani) / 100);
+const bedelMetni = karma
+  ? `${para(t.fiyat.tek_seferlik)} + KDV <small>tek seferlik</small> &nbsp;·&nbsp; ${para(t.fiyat.aylik)} + KDV <small>/ ay</small>`
+  : `${para(t.fiyat.toplam)} + KDV${birim}`;
 
 // ---------- Sayfalar ----------
 const sayfalar = [];
@@ -87,18 +93,18 @@ sayfa(
   }
   ${
     t.aylik_ozet?.length
-      ? `<h3>${aylik ? 'Her Ay Neler Teslim Ediyoruz?' : 'Teslim Edilecekler'}</h3>
-  <div class="ozet">${t.aylik_ozet
+      ? `<h3>${e(t.ozet_basligi || (aylik ? 'Her Ay Neler Teslim Ediyoruz?' : 'Teslim Edilecekler'))}</h3>
+  <div class="ozet${t.ozet_uyari ? ' uyari' : ''}">${t.aylik_ozet
     .map(
       (o) =>
         `<div class="ozet-kutu"><div class="deger">${e(o.deger)}</div><div class="etiket">${e(o.etiket)}</div>${o.not ? `<div class="not">${e(o.not)}</div>` : ''}</div>`
     )
-    .join('')}</div>`
+    .join('')}</div>${t.ozet_kaynak ? `<p class="kaynak">${e(t.ozet_kaynak)}</p>` : ''}`
       : ''
   }
   <div class="bant">
-    <div><span>Paket bedeli</span><strong>${para(t.fiyat.toplam)} + KDV${birim}</strong></div>
-    <p>${e(t.fiyat.paket_adi || t.baslik)} · ${hizmetler.map((h) => e(h.ad)).join(' · ')}</p>
+    <div><span>${karma ? 'Bedel' : 'Paket bedeli'}</span><strong>${bedelMetni}</strong></div>
+    <p>${[t.fiyat.paket_adi, ...hizmetler.map((h) => h.ad)].filter(Boolean).map(e).join(' · ')}</p>
   </div>`
 );
 
@@ -136,7 +142,7 @@ if (t.plan?.length) {
 
 // Referanslar
 const oneCikan = new Set(t.one_cikan_referanslar || []);
-sayfa(
+if (t.referans_sayfasi !== false) sayfa(
   'Bizi Tercih Edenler',
   `${t.referans_notu ? `<p class="giris">${e(t.referans_notu)}</p>` : ''}
   <div class="referanslar">${referanslar
@@ -148,7 +154,14 @@ sayfa(
 );
 
 // Fiyat ve onay
-const kdv = Math.round((t.fiyat.toplam * firma.kdv_orani) / 100);
+const kdv = karma ? 0 : Math.round((t.fiyat.toplam * firma.kdv_orani) / 100);
+const altToplam = karma
+  ? `<tr class="ara"><td>Tek seferlik bedel</td><td class="sag" colspan="2">${para(t.fiyat.tek_seferlik)} + KDV</td></tr>
+      <tr class="ara"><td>Aylık bedel</td><td class="sag" colspan="2">${para(t.fiyat.aylik)} + KDV / ay</td></tr>
+      <tr class="genel"><td>KDV dahil (%${firma.kdv_orani})</td><td class="sag" colspan="2">${para(kdvli(t.fiyat.tek_seferlik))} <small>tek seferlik</small> + ${para(kdvli(t.fiyat.aylik))} <small>/ ay</small></td></tr>`
+  : `<tr class="ara"><td colspan="2">${e(t.fiyat.paket_adi || 'Toplam')}</td><td class="sag">${para(t.fiyat.toplam)}${birim}</td></tr>
+      <tr class="ara"><td colspan="2">KDV (%${firma.kdv_orani})</td><td class="sag">${para(kdv)}</td></tr>
+      <tr class="genel"><td colspan="2">Genel Toplam (KDV dahil)</td><td class="sag">${para(t.fiyat.toplam + kdv)}${birim}</td></tr>`;
 const tumSartlar = [...sartSeti.maddeler, ...(t.ek_sartlar || [])];
 sayfa(
   'Yatırım ve Onay',
@@ -157,13 +170,11 @@ sayfa(
     <tbody>${t.fiyat.kalemler
       .map(
         (k) =>
-          `<tr><td><strong>${e(k.ad)}</strong></td><td>${e(k.aciklama || '')}</td><td class="sag">${k.tutar != null ? para(k.tutar) : '<span class="dahil">Pakete dahil</span>'}</td></tr>`
+          `<tr><td><strong>${e(k.ad)}</strong></td><td>${e(k.aciklama || '')}</td><td class="sag">${k.tutar != null ? para(k.tutar) + e(k.birim || '') : `<span class="dahil">${e(k.dahil_metni || 'Pakete dahil')}</span>`}</td></tr>`
       )
       .join('')}</tbody>
     <tfoot>
-      <tr class="ara"><td colspan="2">${e(t.fiyat.paket_adi || 'Toplam')}</td><td class="sag">${para(t.fiyat.toplam)}${birim}</td></tr>
-      <tr class="ara"><td colspan="2">KDV (%${firma.kdv_orani})</td><td class="sag">${para(kdv)}</td></tr>
-      <tr class="genel"><td colspan="2">Genel Toplam (KDV dahil)</td><td class="sag">${para(t.fiyat.toplam + kdv)}${birim}</td></tr>
+      ${altToplam}
     </tfoot>
   </table>
   <h3>Ödeme ve Çalışma Koşulları</h3>

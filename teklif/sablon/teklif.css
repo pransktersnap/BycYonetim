@@ -179,3 +179,11 @@ ul li::before { content: ''; position: absolute; left: 0; top: 0.62em; width: 2m
 .imza strong { display: block; color: var(--murekkep); font-size: 10.5pt; }
 .imza span { font-size: 8pt; color: var(--gri); letter-spacing: 0.08em; text-transform: uppercase; }
 .onay-notu { font-size: 8.5pt; color: var(--gri); }
+
+/* Karma fiyat (tek seferlik + aylık) ve mevcut durum kutuları */
+.bant strong small, .fiyat tfoot small { font-size: 0.6em; font-weight: 600; opacity: 0.85; }
+.ozet.uyari .deger { color: #d92d20; }
+.kaynak { font-size: 8pt; color: var(--gri); margin-top: 2mm; }
+.fiyat td:first-child { white-space: nowrap; }
+.fiyat th:first-child { width: 31%; }
+.fiyat th:last-child { width: 24%; }

@@ -84,5 +84,16 @@
       "Her ay başında performans raporu",
       "Aylık değerlendirme ve planlama toplantısı"
     ]
+  },
+  "geo": {
+    "ad": "AI Görünürlük (GEO) Düzeltmeleri",
+    "ikon": "ai",
+    "ozet": "Sitenizi ChatGPT ve Gemini gibi yapay zeka asistanlarının okuyup kaynak gösterebileceği yapıya getiriyoruz.",
+    "kalemler": [
+      "Organization, WebSite, Breadcrumb ve SSS şemalarının (JSON-LD) eklenmesi",
+      "Sayfa başlarına net tanım cümleleri, özet blokları ve görünür SSS bölümleri",
+      "llms.txt, ai.txt, Open Graph etiketleri, canonical ve görsel alt metinleri",
+      "Google Search Console kaydı, site haritası gönderimi ve marka profil kayıtları"
+    ]
   }
 }

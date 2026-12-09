@@ -17,7 +17,7 @@ Bu repo BYC Media'nın müşteri tekliflerini tek bir sabit şablondan üretir. 
 | --- | --- | --- |
 | `teklif/sabit/firma.json` | Adres, telefon, e-posta, KDV oranı, teklif geçerlilik süresi | Firma bilgisi değişince |
 | `teklif/sabit/hizmetler.json` | Hizmet kataloğu: ad, özet, standart iş kalemleri | Yeni hizmet eklenince |
-| `teklif/sabit/sartlar.json` | Şart setleri: `aylik` (aylık hizmet), `proje` (tek seferlik iş) | Ticari koşullar değişince |
+| `teklif/sabit/sartlar.json` | Şart setleri: `aylik` (aylık hizmet), `proje` (tek seferlik iş), `karma` (ikisi birlikte) | Ticari koşullar değişince |
 | `teklif/sabit/referanslar.json` + `teklif/varliklar/referanslar/` | Referans logoları | Yeni referans eklenince |
 | `teklif/sablon/teklif.css` | Tasarım (A4, marka mavisi `#007AFF`) | Yalnızca kullanıcı tasarım değişikliği isterse |
 | `teklif/olustur.js` | HTML + PDF üretici | Yeni bölüm türü gerekirse |
@@ -31,6 +31,9 @@ Bu repo BYC Media'nın müşteri tekliflerini tek bir sabit şablondan üretir. 
 - `hizmetler`: `{kod}` katalogdaki anahtardır. `kalemler`, `ozet`, `rozet` verilirse katalogdaki standart metni ezer; müşteriye özel adet/sıklık buraya yazılır. Kapsam sayfası 4 hizmet kartına göre tasarlandı.
 - `plan`: 3 adım `{donem, baslik, maddeler}`. `raporlama`, `beklentiler`: isteğe bağlı.
 - `fiyat`: `tur` (`aylik` | `proje`), `paket_adi`, `kalemler` (`tutar` yoksa "Pakete dahil" yazar), `toplam` (KDV hariç, sayı). KDV ve genel toplamı betik hesaplar.
+- Tek seferlik iş ile aylık hizmet aynı teklifteyse `fiyat.tur: "karma"` kullan: `toplam` yerine `tek_seferlik` ve `aylik` yazılır; kalemlerde `birim` (ör. `" / ay"`) ve `dahil_metni` kullanılabilir. Şart seti olarak `karma` seçilir. Örnek: `2026-12-fonepartner.json`.
+- Kısa teklif için `referans_sayfasi: false` ve `plan` alanını boş bırak (4 sayfa çıkar).
+- `ozet_basligi`, `ozet_uyari` (rakamları kırmızı yapar), `ozet_kaynak`: özet kutularını "bugünkü durum" gibi müşteri verisi göstermek için kullanırken. Rakamlar yalnızca kullanıcının verdiği rapordan alınır ve kaynağı yazılır.
 - `sartlar`: şart seti adı. `ek_sartlar`: bu teklife özel ek maddeler.
 - `one_cikan_referanslar`: referans sayfasında çerçeveyle vurgulanacak firma adları. `referans_notu`: sayfa üstündeki cümle.
 

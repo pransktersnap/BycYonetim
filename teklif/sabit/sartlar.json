@@ -18,5 +18,14 @@
       "Fiyatlara yabancı dil tercümesi dahil değildir.",
       "Teslim edilen projede, genel yapıyı bozmamak kaydıyla 1 ay süreyle değişiklik ve güncellemeler ücretsiz yapılır; sonrasındaki talepler hizmetin türüne göre ücretlendirilir."
     ]
+  },
+  "karma": {
+    "odeme": "Tek seferlik bedelin %40'ı proje başlangıcında, kalanı teslimde; aylık hizmet bedeli her ayın ilk haftasında havale/EFT veya kredi kartı ile tahsil edilir.",
+    "maddeler": [
+      "Gerekli bilgi, içerik ve erişimlerin firmanız tarafından zamanında iletilmesi esastır; bilgi aktarımından kaynaklanan gecikmelerden BYC Media sorumlu tutulamaz.",
+      "Yayına alınan sitede, genel yapıyı bozmamak kaydıyla 1 ay süreyle değişiklik ve güncellemeler ücretsiz yapılır.",
+      "Alan adı, hosting, reklam bütçeleri ve yabancı dil tercümesi fiyatlara dahil değildir.",
+      "SEO ve yapay zeka görünürlüğü çalışmaları birikimli ilerler; arama motoru sıralamaları ve yapay zeka asistanlarının önerileri için kesin sonuç garantisi verilmez."
+    ]
   }
 }
