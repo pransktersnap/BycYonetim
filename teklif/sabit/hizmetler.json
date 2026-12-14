@@ -95,5 +95,16 @@
       "llms.txt, ai.txt, Open Graph etiketleri, canonical ve görsel alt metinleri",
       "Google Search Console kaydı, site haritası gönderimi ve marka profil kayıtları"
     ]
+  },
+  "lead": {
+    "ad": "İçerik ve Lead Toplama",
+    "ikon": "lead",
+    "ozet": "Hedef müşteri segmentinize yönelik içerik üretiyor, bu içerikten gelen talepleri topluyoruz.",
+    "kalemler": [
+      "Hedef segmente özel açılış sayfaları ve içerik üretimi",
+      "Segmentin aradığı anahtar kelimelerde SEO çalışması",
+      "Teklif ve iletişim formlarıyla lead toplanması, taleplerin tarafınıza iletilmesi",
+      "Gelen lead'lerin kaynağına göre aylık raporlanması"
+    ]
   }
 }
